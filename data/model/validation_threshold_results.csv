@@ -1,0 +1,3 @@
+Model,Chosen validation threshold,Validation cost
+Logistic Regression,0.2,56400
+Random Forest,0.3,53100

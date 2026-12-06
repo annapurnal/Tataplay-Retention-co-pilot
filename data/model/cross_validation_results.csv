@@ -1,0 +1,3 @@
+Model,Best Parameters,Best Mean CV F1,CV F1 Standard Deviation,Combinations,CV Fits
+Logistic Regression,{'classifier__C': 100},0.5073073164050608,0.03516537029933597,5,25
+Random Forest,"{'classifier__max_depth': 8, 'classifier__max_features': 5, 'classifier__n_estimators': 100}",0.43854471624586566,0.06136482318502486,45,225
